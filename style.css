@@ -1,0 +1,132 @@
+body{
+    background-color: white;
+    font-family: Arial;
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+    position: sticky;
+    top: 0;
+    padding: 20px 50px;
+    width: 100%;
+}
+.logo{
+    color: rgba(67, 4, 4, 0.944);
+    background-color: aquamarine;
+    height: 25px;
+    padding-top: 4px;
+    width: 100px;
+    padding-left: 6px;
+    border-radius: 10px;
+}
+.navbar ul{
+    list-style: none;
+    display: flex;
+}
+.navbar a {
+    text-decoration: none;
+    color: white;
+    margin-left: 25px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+.hero{
+    display: flex;
+    align-items: center;
+    padding: 70px;
+    justify-content: space-between;
+}
+.text{
+    width: 50%;
+}
+.text h1{
+    font-size: 50px;
+}
+span{
+    color: rgba(27, 209, 209, 0.879);
+}
+.text p{
+    margin: 20px 0;
+    line-height: 1.6;
+    white-space: normal;
+}
+.hero button{
+    background-color: rgba(0, 255, 255, 0.8);
+    height: 30px;
+    width: 90px;
+    border-radius: 4px;
+    cursor: pointer;
+    box-shadow: 5px 5px 10px rgba(8, 50, 50, 0.479);
+}
+.hero button:hover{
+    background-color: rgba(20, 131, 94, 0.536);
+}
+.hero-img img {
+    width: 200px;
+    border-radius: 50%;
+    box-shadow: 0 10px 25px rgba(172, 37, 37, 0.3);
+   
+}
+img {
+    overflow-clip-margin: content-box;
+    overflow: clip;
+    
+}
+.education{
+    padding: 60px;
+    text-align: center;
+}
+section{
+    display: block;
+}
+.edu-box {
+    background: white;
+    margin: 15px auto;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+.Projects{
+    padding: 60px;
+}
+.Projects{
+    text-align: center;
+}
+.pro-container{
+    padding-top: 10px;
+  display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;  
+}
+.card{
+    width: 300px;
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: black;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+}
+.card:hover{
+    box-shadow: 0px 0px 30px rgba(0, 0, 0, 0.44);
+}
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
